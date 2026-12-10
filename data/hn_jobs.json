@@ -1,0 +1,127 @@
+{
+  "source": "Hacker News Firebase API",
+  "updated_at_utc": "2026-12-10T19:10:39.448979+00:00",
+  "count": 15,
+  "jobs": [
+    {
+      "id": 50807128,
+      "title": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
+      "url": "https://questdb.com/careers/core-database-engineer/",
+      "posted_at_utc": "2026-12-08T12:02:17+00:00",
+      "by": "nhourcard",
+      "source": "Hacker News"
+    },
+    {
+      "id": 50805124,
+      "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+      "url": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+      "posted_at_utc": "2026-12-08T07:00:38+00:00",
+      "by": "mbornstein",
+      "source": "Hacker News"
+    },
+    {
+      "id": 50797518,
+      "title": "Converge (YC S23) is hiring a product engineer (NYC)",
+      "url": "https://www.runconverge.com/careers/product-engineer",
+      "posted_at_utc": "2026-12-07T17:01:25+00:00",
+      "by": "thomashlvt",
+      "source": "Hacker News"
+    },
+    {
+      "id": 50785408,
+      "title": "Artie (YC S23) Is Hiring Senior/Staff Engineers and Enterprise AES",
+      "url": "https://artie.com/careers",
+      "posted_at_utc": "2026-12-06T17:04:06+00:00",
+      "by": "j-cheong",
+      "source": "Hacker News"
+    },
+    {
+      "id": 50741799,
+      "title": "Jiga (YC W21) Is Hiring Staff Product Manager to Make Manufacturing Great Again",
+      "url": "https://jiga.io/about-us/",
+      "posted_at_utc": "2026-12-03T07:00:05+00:00",
+      "by": "grmmph",
+      "source": "Hacker News"
+    },
+    {
+      "id": 50727977,
+      "title": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
+      "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
+      "posted_at_utc": "2026-12-02T12:00:58+00:00",
+      "by": "adawg4",
+      "source": "Hacker News"
+    },
+    {
+      "id": 50654353,
+      "title": "Head of Software Engineering – NOX Metals",
+      "url": "https://news.ycombinator.com/item?id=50654353",
+      "posted_at_utc": "2026-11-26T12:00:00+00:00",
+      "by": "zane_heng",
+      "source": "Hacker News"
+    },
+    {
+      "id": 50641323,
+      "title": "Hazel (YC W24) Is Hiring a Product Designer",
+      "url": "https://www.ycombinator.com/companies/hazel-2/jobs/8EhsvYE-product-designer-contract",
+      "posted_at_utc": "2026-11-25T12:00:34+00:00",
+      "by": "augustschen",
+      "source": "Hacker News"
+    },
+    {
+      "id": 50631041,
+      "title": "Weave (YC W25) is hiring ML, AI, product, & design engineers",
+      "url": "https://jobs.ashbyhq.com/weave-os",
+      "posted_at_utc": "2026-11-24T17:00:55+00:00",
+      "by": "adchurch",
+      "source": "Hacker News"
+    },
+    {
+      "id": 50615161,
+      "title": "EasyPost (YC S13) Is Hiring",
+      "url": "https://www.easypost.com/careers/",
+      "posted_at_utc": "2026-11-23T17:00:05+00:00",
+      "by": "jstreebin",
+      "source": "Hacker News"
+    },
+    {
+      "id": 50608390,
+      "title": "CollectWise (YC F24) Is Hiring",
+      "url": "https://www.ycombinator.com/companies/collectwise/jobs/lgobCse-founding-customer-success-manager",
+      "posted_at_utc": "2026-11-23T07:01:08+00:00",
+      "by": "OBrien_1107",
+      "source": "Hacker News"
+    },
+    {
+      "id": 50593679,
+      "title": "Tasklet (YC P26) Is Hiring Product and Agent Infra Engineers",
+      "url": "https://tasklet.ai/careers",
+      "posted_at_utc": "2026-11-21T21:11:08+00:00",
+      "by": "mayop100",
+      "source": "Hacker News"
+    },
+    {
+      "id": 50545238,
+      "title": "Evidence (YC S21) Is Hiring",
+      "url": "https://www.ycombinator.com/companies/evidence/jobs/1xb9PpP-founding-gtm-lead",
+      "posted_at_utc": "2026-11-18T12:00:16+00:00",
+      "by": "amcaskill",
+      "source": "Hacker News"
+    },
+    {
+      "id": 50534429,
+      "title": "YC wrote software to run our internship expo – and an 8-bit SIM to show it off",
+      "url": "https://news.ycombinator.com/item?id=50534429",
+      "posted_at_utc": "2026-11-17T17:00:24+00:00",
+      "by": "ryankicks",
+      "source": "Hacker News"
+    },
+    {
+      "id": 50489589,
+      "title": "Autonomous (YC F25) is hiring MTS to build AI agents that manage your wealth",
+      "url": "https://atg.science/careers",
+      "posted_at_utc": "2026-11-13T21:01:11+00:00",
+      "by": "dkobran",
+      "source": "Hacker News"
+    }
+  ]
+}

@@ -1,1 +1,45 @@
+name: SUPERGENIC Quality Check
 
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: supergenic-quality-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality-check:
+    name: Validate repository files
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Compile Python scripts
+        run: python -m py_compile scripts/fetch_hn_jobs.py
+
+      - name: Validate generated jobs JSON when present
+        run: |
+          if [ -f data/hn_jobs.json ]; then
+            python -m json.tool data/hn_jobs.json > /dev/null
+            echo "Hacker News jobs JSON is valid."
+          else
+            echo "No generated jobs file yet; skipping JSON validation."
+          fi
+
+      - name: Complete
+        run: echo "SUPERGENIC quality checks passed."

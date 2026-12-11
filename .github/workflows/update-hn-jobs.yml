@@ -3,6 +3,8 @@ name: Update Hacker News Jobs
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - 'data/hn_jobs.json'
   workflow_dispatch:
   schedule:
     - cron: "17 6 * * *"

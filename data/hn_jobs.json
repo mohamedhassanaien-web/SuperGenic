@@ -1,8 +1,16 @@
 {
   "source": "Hacker News Firebase API",
-  "updated_at_utc": "2026-12-10T19:16:53.485169+00:00",
+  "updated_at_utc": "2026-12-11T08:10:55.824099+00:00",
   "count": 15,
   "jobs": [
+    {
+      "id": 50844617,
+      "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
+      "url": "https://www.ycombinator.com/companies/multifactor/jobs/JR7YPJD-senior-software-engineer-agent-infrastructure",
+      "posted_at_utc": "2026-12-10T21:16:05+00:00",
+      "by": "multifactor",
+      "source": "Hacker News"
+    },
     {
       "id": 50807128,
       "title": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
@@ -113,14 +121,6 @@
       "url": "https://news.ycombinator.com/item?id=50534429",
       "posted_at_utc": "2026-11-17T17:00:24+00:00",
       "by": "ryankicks",
-      "source": "Hacker News"
-    },
-    {
-      "id": 50489589,
-      "title": "Autonomous (YC F25) is hiring MTS to build AI agents that manage your wealth",
-      "url": "https://atg.science/careers",
-      "posted_at_utc": "2026-11-13T21:01:11+00:00",
-      "by": "dkobran",
       "source": "Hacker News"
     }
   ]

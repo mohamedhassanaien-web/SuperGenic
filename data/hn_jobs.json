@@ -1,8 +1,16 @@
 {
   "source": "Hacker News Firebase API",
-  "updated_at_utc": "2026-12-13T08:20:04.527494+00:00",
+  "updated_at_utc": "2026-12-14T08:49:25.285804+00:00",
   "count": 15,
   "jobs": [
+    {
+      "id": 50881178,
+      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+      "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+      "posted_at_utc": "2026-12-13T21:00:31+00:00",
+      "by": "rooppal",
+      "source": "Hacker News"
+    },
     {
       "id": 50844617,
       "title": "Multifactor (YC F25) is hiring an agent infrastructure engineer in San Francisco",
@@ -113,14 +121,6 @@
       "url": "https://www.ycombinator.com/companies/evidence/jobs/1xb9PpP-founding-gtm-lead",
       "posted_at_utc": "2026-11-18T12:00:16+00:00",
       "by": "amcaskill",
-      "source": "Hacker News"
-    },
-    {
-      "id": 50534429,
-      "title": "YC wrote software to run our internship expo – and an 8-bit SIM to show it off",
-      "url": "https://news.ycombinator.com/item?id=50534429",
-      "posted_at_utc": "2026-11-17T17:00:24+00:00",
-      "by": "ryankicks",
       "source": "Hacker News"
     }
   ]

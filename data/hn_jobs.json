@@ -1,8 +1,24 @@
 {
   "source": "Hacker News Firebase API",
-  "updated_at_utc": "2026-12-16T07:17:51.422188+00:00",
+  "updated_at_utc": "2026-12-17T07:19:11.442217+00:00",
   "count": 15,
   "jobs": [
+    {
+      "id": 50922351,
+      "title": "Statular (YC S23) Is Hiring a Founding Engineer",
+      "url": "https://www.workatastartup.com/jobs/130698",
+      "posted_at_utc": "2026-12-16T17:00:27+00:00",
+      "by": "brianjkim21",
+      "source": "Hacker News"
+    },
+    {
+      "id": 50918333,
+      "title": "TrueVault (YC W14) Is Hiring an AE and a Customer Success Engineer",
+      "url": "https://www.ycombinator.com/companies/truevault",
+      "posted_at_utc": "2026-12-16T12:00:12+00:00",
+      "by": "jason_wang",
+      "source": "Hacker News"
+    },
     {
       "id": 50881178,
       "title": "Bild AI (YC W25) Is Hiring Founding Product Engineers",
@@ -105,22 +121,6 @@
       "url": "https://www.ycombinator.com/companies/collectwise/jobs/lgobCse-founding-customer-success-manager",
       "posted_at_utc": "2026-11-23T07:01:08+00:00",
       "by": "OBrien_1107",
-      "source": "Hacker News"
-    },
-    {
-      "id": 50593679,
-      "title": "Tasklet (YC P26) Is Hiring Product and Agent Infra Engineers",
-      "url": "https://tasklet.ai/careers",
-      "posted_at_utc": "2026-11-21T21:11:08+00:00",
-      "by": "mayop100",
-      "source": "Hacker News"
-    },
-    {
-      "id": 50545238,
-      "title": "Evidence (YC S21) Is Hiring",
-      "url": "https://www.ycombinator.com/companies/evidence/jobs/1xb9PpP-founding-gtm-lead",
-      "posted_at_utc": "2026-11-18T12:00:16+00:00",
-      "by": "amcaskill",
       "source": "Hacker News"
     }
   ]

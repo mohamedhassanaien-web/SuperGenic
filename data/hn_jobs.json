@@ -1,8 +1,24 @@
 {
   "source": "Hacker News Firebase API",
-  "updated_at_utc": "2026-12-17T07:19:11.442217+00:00",
+  "updated_at_utc": "2026-12-18T07:23:22.027504+00:00",
   "count": 15,
   "jobs": [
+    {
+      "id": 50942629,
+      "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
+      "url": "https://www.workatastartup.com/jobs/131519",
+      "posted_at_utc": "2026-12-17T21:00:10+00:00",
+      "by": "siamakfrey",
+      "source": "Hacker News"
+    },
+    {
+      "id": 50938786,
+      "title": "Tasklet (YC P26) Is Hiring for Customer Success in SF",
+      "url": "https://tasklet.ai/careers/customer-success-engineer",
+      "posted_at_utc": "2026-12-17T17:00:14+00:00",
+      "by": "mayop100",
+      "source": "Hacker News"
+    },
     {
       "id": 50922351,
       "title": "Statular (YC S23) Is Hiring a Founding Engineer",
@@ -105,22 +121,6 @@
       "url": "https://jobs.ashbyhq.com/weave-os",
       "posted_at_utc": "2026-11-24T17:00:55+00:00",
       "by": "adchurch",
-      "source": "Hacker News"
-    },
-    {
-      "id": 50615161,
-      "title": "EasyPost (YC S13) Is Hiring",
-      "url": "https://www.easypost.com/careers/",
-      "posted_at_utc": "2026-11-23T17:00:05+00:00",
-      "by": "jstreebin",
-      "source": "Hacker News"
-    },
-    {
-      "id": 50608390,
-      "title": "CollectWise (YC F24) Is Hiring",
-      "url": "https://www.ycombinator.com/companies/collectwise/jobs/lgobCse-founding-customer-success-manager",
-      "posted_at_utc": "2026-11-23T07:01:08+00:00",
-      "by": "OBrien_1107",
       "source": "Hacker News"
     }
   ]

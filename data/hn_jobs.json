@@ -1,8 +1,16 @@
 {
   "source": "Hacker News Firebase API",
-  "updated_at_utc": "2026-12-18T07:23:22.027504+00:00",
+  "updated_at_utc": "2026-12-19T07:07:36.459723+00:00",
   "count": 15,
   "jobs": [
+    {
+      "id": 50950255,
+      "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
+      "url": "https://www.ycombinator.com/companies/glasskube/jobs/RUjNOvW-founding-gtm",
+      "posted_at_utc": "2026-12-18T12:01:11+00:00",
+      "by": "louis_w_gk",
+      "source": "Hacker News"
+    },
     {
       "id": 50942629,
       "title": "Sprites (YC W22) is hiring an AI harness engineer in San Francisco",
@@ -113,14 +121,6 @@
       "url": "https://www.ycombinator.com/companies/hazel-2/jobs/8EhsvYE-product-designer-contract",
       "posted_at_utc": "2026-11-25T12:00:34+00:00",
       "by": "augustschen",
-      "source": "Hacker News"
-    },
-    {
-      "id": 50631041,
-      "title": "Weave (YC W25) is hiring ML, AI, product, & design engineers",
-      "url": "https://jobs.ashbyhq.com/weave-os",
-      "posted_at_utc": "2026-11-24T17:00:55+00:00",
-      "by": "adchurch",
       "source": "Hacker News"
     }
   ]

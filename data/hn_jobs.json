@@ -1,8 +1,16 @@
 {
   "source": "Hacker News Firebase API",
-  "updated_at_utc": "2026-12-23T07:27:36.881426+00:00",
+  "updated_at_utc": "2026-12-24T07:28:00.449017+00:00",
   "count": 15,
   "jobs": [
+    {
+      "id": 51034329,
+      "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
+      "url": "https://gist.github.com/bluepnume/2be1e766a043093833e3caed026f569c",
+      "posted_at_utc": "2026-12-24T07:01:01+00:00",
+      "by": "bluepnume",
+      "source": "Hacker News"
+    },
     {
       "id": 50950255,
       "title": "Glasskube (YC S24) Is Hiring a Founding GTM in Chicago",
@@ -113,14 +121,6 @@
       "url": "https://news.ycombinator.com/item?id=50654353",
       "posted_at_utc": "2026-11-26T12:00:00+00:00",
       "by": "zane_heng",
-      "source": "Hacker News"
-    },
-    {
-      "id": 50641323,
-      "title": "Hazel (YC W24) Is Hiring a Product Designer",
-      "url": "https://www.ycombinator.com/companies/hazel-2/jobs/8EhsvYE-product-designer-contract",
-      "posted_at_utc": "2026-11-25T12:00:34+00:00",
-      "by": "augustschen",
       "source": "Hacker News"
     }
   ]

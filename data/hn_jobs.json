@@ -1,8 +1,16 @@
 {
   "source": "Hacker News Firebase API",
-  "updated_at_utc": "2026-12-24T07:28:00.449017+00:00",
+  "updated_at_utc": "2026-12-25T07:28:00.139494+00:00",
   "count": 15,
   "jobs": [
+    {
+      "id": 51046929,
+      "title": "CollectWise (YC F24) Is Hiring",
+      "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
+      "posted_at_utc": "2026-12-25T07:01:20+00:00",
+      "by": "OBrien_1107",
+      "source": "Hacker News"
+    },
     {
       "id": 51034329,
       "title": "OneText (YC W23) Is Hiring an Engineering Leader (Remote or SF Bay Area)",
@@ -113,14 +121,6 @@
       "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
       "posted_at_utc": "2026-12-02T12:00:58+00:00",
       "by": "adawg4",
-      "source": "Hacker News"
-    },
-    {
-      "id": 50654353,
-      "title": "Head of Software Engineering – NOX Metals",
-      "url": "https://news.ycombinator.com/item?id=50654353",
-      "posted_at_utc": "2026-11-26T12:00:00+00:00",
-      "by": "zane_heng",
       "source": "Hacker News"
     }
   ]

@@ -1,8 +1,16 @@
 {
   "source": "Hacker News Firebase API",
-  "updated_at_utc": "2026-12-26T07:17:17.092013+00:00",
+  "updated_at_utc": "2026-12-27T07:16:20.943162+00:00",
   "count": 15,
   "jobs": [
+    {
+      "id": 51060154,
+      "title": "9 Mothers (YC P26) Is Hiring in Austin, TX",
+      "url": "https://9mothers.com/careers",
+      "posted_at_utc": "2026-12-26T12:00:09+00:00",
+      "by": "ukd1",
+      "source": "Hacker News"
+    },
     {
       "id": 51046929,
       "title": "CollectWise (YC F24) Is Hiring",
@@ -113,14 +121,6 @@
       "url": "https://jiga.io/about-us/",
       "posted_at_utc": "2026-12-03T07:00:05+00:00",
       "by": "grmmph",
-      "source": "Hacker News"
-    },
-    {
-      "id": 50727977,
-      "title": "Autostep (YC P26) Is Hiring – AI/Software Engineering Contractor",
-      "url": "https://jobs.dover.com/autostep/6464a6d6-7483-4496-83c3-4e373e7b9244",
-      "posted_at_utc": "2026-12-02T12:00:58+00:00",
-      "by": "adawg4",
       "source": "Hacker News"
     }
   ]
